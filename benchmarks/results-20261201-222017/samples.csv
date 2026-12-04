@@ -1,0 +1,1261 @@
+﻿stage,scenario,iteration,device,cutoff,elapsed_ns
+S,latest_index,1,1,2026-09-07 12:00:00,35300
+S,latest_scan,1,1,2026-09-07 12:00:00,1148200
+S,report_7d,1,,,2806300
+S,report_30d,1,,,11257600
+S,daily_summary,1,,,64700
+S,daily_detail,1,,,2270900
+S,bill,1,,,6568400
+S,bill,2,,,6412400
+S,daily_detail,2,,,2325700
+S,daily_summary,2,,,44000
+S,report_30d,2,,,11897000
+S,report_7d,2,,,3005900
+S,latest_scan,2,4,2026-09-07 12:00:00,1167300
+S,latest_index,2,4,2026-09-07 12:00:00,21100
+S,latest_index,3,1,2026-10-17 12:00:00,10800
+S,latest_scan,3,1,2026-10-17 12:00:00,1274100
+S,report_7d,3,,,2866500
+S,report_30d,3,,,11576400
+S,daily_summary,3,,,66000
+S,daily_detail,3,,,2377300
+S,bill,3,,,6168100
+S,bill,4,,,6217700
+S,daily_detail,4,,,2551000
+S,daily_summary,4,,,51000
+S,report_30d,4,,,11231300
+S,report_7d,4,,,2990800
+S,latest_scan,4,4,2026-10-17 12:00:00,1386500
+S,latest_index,4,4,2026-10-17 12:00:00,20900
+S,latest_index,5,1,2026-11-26 12:00:00,9800
+S,latest_scan,5,1,2026-11-26 12:00:00,1487900
+S,report_7d,5,,,2676600
+S,report_30d,5,,,12911800
+S,daily_summary,5,,,61400
+S,daily_detail,5,,,2223800
+S,bill,5,,,6186700
+S,bill,6,,,7287400
+S,daily_detail,6,,,2733700
+S,daily_summary,6,,,47600
+S,report_30d,6,,,11784800
+S,report_7d,6,,,2805400
+S,latest_scan,6,4,2026-11-26 12:00:00,1539400
+S,latest_index,6,4,2026-11-26 12:00:00,17900
+S,latest_index,7,1,2026-09-07 12:00:00,9300
+S,latest_scan,7,1,2026-09-07 12:00:00,1040300
+S,report_7d,7,,,2645900
+S,report_30d,7,,,12575000
+S,daily_summary,7,,,62800
+S,daily_detail,7,,,2210700
+S,bill,7,,,6075500
+S,bill,8,,,6546400
+S,daily_detail,8,,,2449500
+S,daily_summary,8,,,45700
+S,report_30d,8,,,11123700
+S,report_7d,8,,,2724100
+S,latest_scan,8,4,2026-09-07 12:00:00,1165800
+S,latest_index,8,4,2026-09-07 12:00:00,19700
+S,latest_index,9,1,2026-10-17 12:00:00,10200
+S,latest_scan,9,1,2026-10-17 12:00:00,1244200
+S,report_7d,9,,,2685000
+S,report_30d,9,,,11456700
+S,daily_summary,9,,,65800
+S,daily_detail,9,,,2279900
+S,bill,9,,,5870800
+S,bill,10,,,6362900
+S,daily_detail,10,,,2720900
+S,daily_summary,10,,,44800
+S,report_30d,10,,,11550100
+S,report_7d,10,,,2692900
+S,latest_scan,10,4,2026-10-17 12:00:00,2002500
+S,latest_index,10,4,2026-10-17 12:00:00,68600
+S,latest_index,11,1,2026-11-26 12:00:00,12100
+S,latest_scan,11,1,2026-11-26 12:00:00,1456200
+S,report_7d,11,,,2830200
+S,report_30d,11,,,12349600
+S,daily_summary,11,,,62500
+S,daily_detail,11,,,2293300
+S,bill,11,,,6042700
+S,bill,12,,,6173100
+S,daily_detail,12,,,2273700
+S,daily_summary,12,,,40100
+S,report_30d,12,,,11593200
+S,report_7d,12,,,2936800
+S,latest_scan,12,4,2026-11-26 12:00:00,1553900
+S,latest_index,12,4,2026-11-26 12:00:00,18000
+S,latest_index,13,1,2026-09-07 12:00:00,9100
+S,latest_scan,13,1,2026-09-07 12:00:00,1025000
+S,report_7d,13,,,2678900
+S,report_30d,13,,,11342900
+S,daily_summary,13,,,50800
+S,daily_detail,13,,,2164600
+S,bill,13,,,5820300
+S,bill,14,,,5725000
+S,daily_detail,14,,,2173500
+S,daily_summary,14,,,40200
+S,report_30d,14,,,10650300
+S,report_7d,14,,,2553200
+S,latest_scan,14,4,2026-09-07 12:00:00,1097300
+S,latest_index,14,4,2026-09-07 12:00:00,13600
+S,latest_index,15,1,2026-10-17 12:00:00,9500
+S,latest_scan,15,1,2026-10-17 12:00:00,1231200
+S,report_7d,15,,,2575300
+S,report_30d,15,,,10772800
+S,daily_summary,15,,,46700
+S,daily_detail,15,,,2168600
+S,bill,15,,,6018400
+S,bill,16,,,6222800
+S,daily_detail,16,,,2395800
+S,daily_summary,16,,,45500
+S,report_30d,16,,,12472400
+S,report_7d,16,,,2740600
+S,latest_scan,16,4,2026-10-17 12:00:00,2314500
+S,latest_index,16,4,2026-10-17 12:00:00,22200
+S,latest_index,17,1,2026-11-26 12:00:00,12000
+S,latest_scan,17,1,2026-11-26 12:00:00,1449200
+S,report_7d,17,,,2798700
+S,report_30d,17,,,11802700
+S,daily_summary,17,,,67900
+S,daily_detail,17,,,2269500
+S,bill,17,,,6520700
+S,bill,18,,,6079500
+S,daily_detail,18,,,2415700
+S,daily_summary,18,,,46600
+S,report_30d,18,,,11585600
+S,report_7d,18,,,2808000
+S,latest_scan,18,4,2026-11-26 12:00:00,2475900
+S,latest_index,18,4,2026-11-26 12:00:00,25600
+S,latest_index,19,1,2026-09-07 12:00:00,12000
+S,latest_scan,19,1,2026-09-07 12:00:00,1230700
+S,report_7d,19,,,2862300
+S,report_30d,19,,,10977400
+S,daily_summary,19,,,56500
+S,daily_detail,19,,,2261500
+S,bill,19,,,6507000
+S,bill,20,,,6187800
+S,daily_detail,20,,,2642200
+S,daily_summary,20,,,64600
+S,report_30d,20,,,11767100
+S,report_7d,20,,,2658800
+S,latest_scan,20,4,2026-09-07 12:00:00,1394300
+S,latest_index,20,4,2026-09-07 12:00:00,40200
+S,latest_index,21,1,2026-10-17 12:00:00,12900
+S,latest_scan,21,1,2026-10-17 12:00:00,1259100
+S,report_7d,21,,,3306300
+S,report_30d,21,,,12336800
+S,daily_summary,21,,,81300
+S,daily_detail,21,,,2488300
+S,bill,21,,,7134200
+S,bill,22,,,6705500
+S,daily_detail,22,,,2564700
+S,daily_summary,22,,,67200
+S,report_30d,22,,,12653500
+S,report_7d,22,,,2778900
+S,latest_scan,22,4,2026-10-17 12:00:00,2424600
+S,latest_index,22,4,2026-10-17 12:00:00,51800
+S,latest_index,23,1,2026-11-26 12:00:00,19000
+S,latest_scan,23,1,2026-11-26 12:00:00,2225800
+S,report_7d,23,,,2772500
+S,report_30d,23,,,12623100
+S,daily_summary,23,,,74500
+S,daily_detail,23,,,2355000
+S,bill,23,,,6293200
+S,bill,24,,,6162100
+S,daily_detail,24,,,2314900
+S,daily_summary,24,,,47700
+S,report_30d,24,,,14398500
+S,report_7d,24,,,2960000
+S,latest_scan,24,4,2026-11-26 12:00:00,1656000
+S,latest_index,24,4,2026-11-26 12:00:00,28600
+S,latest_index,25,1,2026-09-07 12:00:00,12000
+S,latest_scan,25,1,2026-09-07 12:00:00,1101100
+S,report_7d,25,,,3174200
+S,report_30d,25,,,11257000
+S,daily_summary,25,,,59300
+S,daily_detail,25,,,2276500
+S,bill,25,,,5857100
+S,bill,26,,,6013300
+S,daily_detail,26,,,2987800
+S,daily_summary,26,,,58700
+S,report_30d,26,,,10951000
+S,report_7d,26,,,2708600
+S,latest_scan,26,4,2026-09-07 12:00:00,1229300
+S,latest_index,26,4,2026-09-07 12:00:00,20600
+S,latest_index,27,1,2026-10-17 12:00:00,10000
+S,latest_scan,27,1,2026-10-17 12:00:00,1287200
+S,report_7d,27,,,3540200
+S,report_30d,27,,,17072400
+S,daily_summary,27,,,79900
+S,daily_detail,27,,,2558600
+S,bill,27,,,6012800
+S,bill,28,,,6647300
+S,daily_detail,28,,,2375600
+S,daily_summary,28,,,49100
+S,report_30d,28,,,12179800
+S,report_7d,28,,,2782400
+S,latest_scan,28,4,2026-10-17 12:00:00,1380300
+S,latest_index,28,4,2026-10-17 12:00:00,25200
+S,latest_index,29,1,2026-11-26 12:00:00,13600
+S,latest_scan,29,1,2026-11-26 12:00:00,1520300
+S,report_7d,29,,,2893700
+S,report_30d,29,,,13726400
+S,daily_summary,29,,,69000
+S,daily_detail,29,,,2631100
+S,bill,29,,,8194800
+S,bill,30,,,6698200
+S,daily_detail,30,,,2611700
+S,daily_summary,30,,,60600
+S,report_30d,30,,,15280300
+S,report_7d,30,,,3493300
+S,latest_scan,30,4,2026-11-26 12:00:00,2673000
+S,latest_index,30,4,2026-11-26 12:00:00,66300
+S,latest_index,31,1,2026-09-07 12:00:00,21000
+S,latest_scan,31,1,2026-09-07 12:00:00,1703400
+S,report_7d,31,,,2907600
+S,report_30d,31,,,14431100
+S,daily_summary,31,,,68400
+S,daily_detail,31,,,2388500
+S,bill,31,,,6352200
+S,bill,32,,,6603800
+S,daily_detail,32,,,2420800
+S,daily_summary,32,,,51900
+S,report_30d,32,,,14272300
+S,report_7d,32,,,4064100
+S,latest_scan,32,4,2026-09-07 12:00:00,1218600
+S,latest_index,32,4,2026-09-07 12:00:00,22100
+S,latest_index,33,1,2026-10-17 12:00:00,10200
+S,latest_scan,33,1,2026-10-17 12:00:00,1377300
+S,report_7d,33,,,4304200
+S,report_30d,33,,,13362500
+S,daily_summary,33,,,75000
+S,daily_detail,33,,,2543200
+S,bill,33,,,7603300
+S,bill,34,,,6169200
+S,daily_detail,34,,,2359100
+S,daily_summary,34,,,47800
+S,report_30d,34,,,11931500
+S,report_7d,34,,,2641700
+S,latest_scan,34,4,2026-10-17 12:00:00,1354300
+S,latest_index,34,4,2026-10-17 12:00:00,16500
+S,latest_index,35,1,2026-11-26 12:00:00,9300
+S,latest_scan,35,1,2026-11-26 12:00:00,1433800
+S,report_7d,35,,,2691900
+S,report_30d,35,,,11829500
+S,daily_summary,35,,,65200
+S,daily_detail,35,,,2300000
+S,bill,35,,,6281700
+S,bill,36,,,5933700
+S,daily_detail,36,,,2427700
+S,daily_summary,36,,,46100
+S,report_30d,36,,,12212300
+S,report_7d,36,,,2795600
+S,latest_scan,36,4,2026-11-26 12:00:00,2644900
+S,latest_index,36,4,2026-11-26 12:00:00,42700
+S,latest_index,37,1,2026-09-07 12:00:00,18400
+S,latest_scan,37,1,2026-09-07 12:00:00,1259100
+S,report_7d,37,,,3742000
+S,report_30d,37,,,12426500
+S,daily_summary,37,,,87500
+S,daily_detail,37,,,3217800
+S,bill,37,,,8050200
+S,bill,38,,,6228300
+S,daily_detail,38,,,2478400
+S,daily_summary,38,,,58100
+S,report_30d,38,,,11585800
+S,report_7d,38,,,3115400
+S,latest_scan,38,4,2026-09-07 12:00:00,1305200
+S,latest_index,38,4,2026-09-07 12:00:00,47100
+S,latest_index,39,1,2026-10-17 12:00:00,13600
+S,latest_scan,39,1,2026-10-17 12:00:00,1467700
+S,report_7d,39,,,2828800
+S,report_30d,39,,,11075200
+S,daily_summary,39,,,57900
+S,daily_detail,39,,,2322000
+S,bill,39,,,5981700
+S,bill,40,,,5818500
+S,daily_detail,40,,,2323800
+S,daily_summary,40,,,43400
+S,report_30d,40,,,12248500
+S,report_7d,40,,,2666600
+S,latest_scan,40,4,2026-10-17 12:00:00,2084000
+S,latest_index,40,4,2026-10-17 12:00:00,25800
+S,latest_index,41,1,2026-11-26 12:00:00,11500
+S,latest_scan,41,1,2026-11-26 12:00:00,1569400
+S,report_7d,41,,,3027600
+S,report_30d,41,,,12140600
+S,daily_summary,41,,,74700
+S,daily_detail,41,,,2463100
+S,bill,41,,,6981600
+S,bill,42,,,5879400
+S,daily_detail,42,,,2554600
+S,daily_summary,42,,,54600
+S,report_30d,42,,,12157800
+S,report_7d,42,,,2747200
+S,latest_scan,42,4,2026-11-26 12:00:00,3452300
+S,latest_index,42,4,2026-11-26 12:00:00,29200
+S,latest_index,43,1,2026-09-07 12:00:00,10700
+S,latest_scan,43,1,2026-09-07 12:00:00,1070700
+S,report_7d,43,,,2673900
+S,report_30d,43,,,11273400
+S,daily_summary,43,,,81100
+S,daily_detail,43,,,2237100
+S,bill,43,,,6108400
+S,bill,44,,,5738000
+S,daily_detail,44,,,2245200
+S,daily_summary,44,,,49700
+S,report_30d,44,,,11339400
+S,report_7d,44,,,2612000
+S,latest_scan,44,4,2026-09-07 12:00:00,2118400
+S,latest_index,44,4,2026-09-07 12:00:00,46200
+S,latest_index,45,1,2026-10-17 12:00:00,19200
+S,latest_scan,45,1,2026-10-17 12:00:00,1811600
+S,report_7d,45,,,2950600
+S,report_30d,45,,,11774900
+S,daily_summary,45,,,66200
+S,daily_detail,45,,,2334500
+S,bill,45,,,6308900
+S,bill,46,,,5736400
+S,daily_detail,46,,,2325700
+S,daily_summary,46,,,46000
+S,report_30d,46,,,11214600
+S,report_7d,46,,,2690600
+S,latest_scan,46,4,2026-10-17 12:00:00,2404900
+S,latest_index,46,4,2026-10-17 12:00:00,27600
+S,latest_index,47,1,2026-11-26 12:00:00,13500
+S,latest_scan,47,1,2026-11-26 12:00:00,1642900
+S,report_7d,47,,,3375600
+S,report_30d,47,,,11996500
+S,daily_summary,47,,,83800
+S,daily_detail,47,,,2555200
+S,bill,47,,,5787200
+S,bill,48,,,6241900
+S,daily_detail,48,,,2560900
+S,daily_summary,48,,,64600
+S,report_30d,48,,,11552500
+S,report_7d,48,,,2692800
+S,latest_scan,48,4,2026-11-26 12:00:00,2553500
+S,latest_index,48,4,2026-11-26 12:00:00,26600
+S,latest_index,49,1,2026-09-07 12:00:00,12100
+S,latest_scan,49,1,2026-09-07 12:00:00,1067500
+S,report_7d,49,,,2705900
+S,report_30d,49,,,11398600
+S,daily_summary,49,,,69400
+S,daily_detail,49,,,2399500
+S,bill,49,,,6145700
+S,bill,50,,,6194500
+S,daily_detail,50,,,2333600
+S,daily_summary,50,,,46700
+S,report_30d,50,,,10918600
+S,report_7d,50,,,2577500
+S,latest_scan,50,4,2026-09-07 12:00:00,1134700
+S,latest_index,50,4,2026-09-07 12:00:00,15100
+S,latest_index,51,1,2026-10-17 12:00:00,9000
+S,latest_scan,51,1,2026-10-17 12:00:00,1224500
+S,report_7d,51,,,2633400
+S,report_30d,51,,,10900100
+S,daily_summary,51,,,56200
+S,daily_detail,51,,,2169900
+S,bill,51,,,5913300
+S,bill,52,,,6025000
+S,daily_detail,52,,,2237200
+S,daily_summary,52,,,40200
+S,report_30d,52,,,10780000
+S,report_7d,52,,,2570000
+S,latest_scan,52,4,2026-10-17 12:00:00,1325900
+S,latest_index,52,4,2026-10-17 12:00:00,15000
+S,latest_index,53,1,2026-11-26 12:00:00,8900
+S,latest_scan,53,1,2026-11-26 12:00:00,1421900
+S,report_7d,53,,,2552200
+S,report_30d,53,,,10765100
+S,daily_summary,53,,,52400
+S,daily_detail,53,,,2152000
+S,bill,53,,,5770000
+S,bill,54,,,5804000
+S,daily_detail,54,,,2193400
+S,daily_summary,54,,,37100
+S,report_30d,54,,,10862400
+S,report_7d,54,,,2681900
+S,latest_scan,54,4,2026-11-26 12:00:00,2504400
+S,latest_index,54,4,2026-11-26 12:00:00,18900
+S,latest_index,55,1,2026-09-07 12:00:00,11000
+S,latest_scan,55,1,2026-09-07 12:00:00,1029000
+S,report_7d,55,,,2572900
+S,report_30d,55,,,12114300
+S,daily_summary,55,,,78500
+S,daily_detail,55,,,2328200
+S,bill,55,,,6274200
+S,bill,56,,,6556200
+S,daily_detail,56,,,2576600
+S,daily_summary,56,,,48600
+S,report_30d,56,,,11041400
+S,report_7d,56,,,2705100
+S,latest_scan,56,4,2026-09-07 12:00:00,1952000
+S,latest_index,56,4,2026-09-07 12:00:00,23400
+S,latest_index,57,1,2026-10-17 12:00:00,11200
+S,latest_scan,57,1,2026-10-17 12:00:00,1227900
+S,report_7d,57,,,2768200
+S,report_30d,57,,,11241800
+S,daily_summary,57,,,81200
+S,daily_detail,57,,,2299300
+S,bill,57,,,5772800
+S,bill,58,,,5735400
+S,daily_detail,58,,,2206600
+S,daily_summary,58,,,38000
+S,report_30d,58,,,10629500
+S,report_7d,58,,,2599200
+S,latest_scan,58,4,2026-10-17 12:00:00,1519900
+S,latest_index,58,4,2026-10-17 12:00:00,20300
+S,latest_index,59,1,2026-11-26 12:00:00,10400
+S,latest_scan,59,1,2026-11-26 12:00:00,1420400
+S,report_7d,59,,,2598700
+S,report_30d,59,,,10736700
+S,daily_summary,59,,,46000
+S,daily_detail,59,,,2125500
+S,bill,59,,,5660000
+S,bill,60,,,5640800
+S,daily_detail,60,,,2125700
+S,daily_summary,60,,,35000
+S,report_30d,60,,,10399000
+S,report_7d,60,,,2567800
+S,latest_scan,60,4,2026-11-26 12:00:00,1461400
+S,latest_index,60,4,2026-11-26 12:00:00,12100
+M,latest_index,1,1,2026-09-07 12:00:00,104000
+M,latest_scan,1,1,2026-09-07 12:00:00,20253500
+M,report_7d,1,,,17254400
+M,report_30d,1,,,77999800
+M,daily_summary,1,,,74100
+M,daily_detail,1,,,13867900
+M,bill,1,,,9600300
+M,bill,2,,,8850200
+M,daily_detail,2,,,14170900
+M,daily_summary,2,,,61800
+M,report_30d,2,,,77077200
+M,report_7d,2,,,16269900
+M,latest_scan,2,4,2026-09-07 12:00:00,16418400
+M,latest_index,2,4,2026-09-07 12:00:00,57100
+M,latest_index,3,1,2026-10-17 12:00:00,17300
+M,latest_scan,3,1,2026-10-17 12:00:00,16585600
+M,report_7d,3,,,16992700
+M,report_30d,3,,,84094900
+M,daily_summary,3,,,77700
+M,daily_detail,3,,,14058700
+M,bill,3,,,6460200
+M,bill,4,,,6644100
+M,daily_detail,4,,,16099700
+M,daily_summary,4,,,90500
+M,report_30d,4,,,110795600
+M,report_7d,4,,,18899200
+M,latest_scan,4,4,2026-10-17 12:00:00,19969000
+M,latest_index,4,4,2026-10-17 12:00:00,121800
+M,latest_index,5,1,2026-11-26 12:00:00,58600
+M,latest_scan,5,1,2026-11-26 12:00:00,22110200
+M,report_7d,5,,,18426600
+M,report_30d,5,,,82509800
+M,daily_summary,5,,,74800
+M,daily_detail,5,,,15692500
+M,bill,5,,,6404600
+M,bill,6,,,5981600
+M,daily_detail,6,,,15562500
+M,daily_summary,6,,,57100
+M,report_30d,6,,,79116000
+M,report_7d,6,,,19769000
+M,latest_scan,6,4,2026-11-26 12:00:00,19549500
+M,latest_index,6,4,2026-11-26 12:00:00,66000
+M,latest_index,7,1,2026-09-07 12:00:00,18100
+M,latest_scan,7,1,2026-09-07 12:00:00,17323200
+M,report_7d,7,,,17241100
+M,report_30d,7,,,84480500
+M,daily_summary,7,,,102100
+M,daily_detail,7,,,16758100
+M,bill,7,,,7026200
+M,bill,8,,,6185600
+M,daily_detail,8,,,16362000
+M,daily_summary,8,,,72900
+M,report_30d,8,,,87456800
+M,report_7d,8,,,23617600
+M,latest_scan,8,4,2026-09-07 12:00:00,24840600
+M,latest_index,8,4,2026-09-07 12:00:00,89200
+M,latest_index,9,1,2026-10-17 12:00:00,26900
+M,latest_scan,9,1,2026-10-17 12:00:00,21359200
+M,report_7d,9,,,19261200
+M,report_30d,9,,,94088500
+M,daily_summary,9,,,89700
+M,daily_detail,9,,,16920800
+M,bill,9,,,10509600
+M,bill,10,,,11534400
+M,daily_detail,10,,,17894300
+M,daily_summary,10,,,91300
+M,report_30d,10,,,98069400
+M,report_7d,10,,,18305300
+M,latest_scan,10,4,2026-10-17 12:00:00,24099300
+M,latest_index,10,4,2026-10-17 12:00:00,78700
+M,latest_index,11,1,2026-11-26 12:00:00,30500
+M,latest_scan,11,1,2026-11-26 12:00:00,21754800
+M,report_7d,11,,,17391100
+M,report_30d,11,,,92473000
+M,daily_summary,11,,,82700
+M,daily_detail,11,,,17343200
+M,bill,11,,,8718600
+M,bill,12,,,6354700
+M,daily_detail,12,,,15589800
+M,daily_summary,12,,,109700
+M,report_30d,12,,,84611500
+M,report_7d,12,,,23346400
+M,latest_scan,12,4,2026-11-26 12:00:00,22921700
+M,latest_index,12,4,2026-11-26 12:00:00,76000
+M,latest_index,13,1,2026-09-07 12:00:00,23900
+M,latest_scan,13,1,2026-09-07 12:00:00,21570900
+M,report_7d,13,,,26443400
+M,report_30d,13,,,80176600
+M,daily_summary,13,,,78900
+M,daily_detail,13,,,14912100
+M,bill,13,,,6219900
+M,bill,14,,,5914100
+M,daily_detail,14,,,13880700
+M,daily_summary,14,,,61700
+M,report_30d,14,,,74837000
+M,report_7d,14,,,17401200
+M,latest_scan,14,4,2026-09-07 12:00:00,15925800
+M,latest_index,14,4,2026-09-07 12:00:00,49200
+M,latest_index,15,1,2026-10-17 12:00:00,17400
+M,latest_scan,15,1,2026-10-17 12:00:00,15589900
+M,report_7d,15,,,16788300
+M,report_30d,15,,,74832400
+M,daily_summary,15,,,74700
+M,daily_detail,15,,,15406400
+M,bill,15,,,6691000
+M,bill,16,,,6361300
+M,daily_detail,16,,,13269600
+M,daily_summary,16,,,54700
+M,report_30d,16,,,77317700
+M,report_7d,16,,,16091300
+M,latest_scan,16,4,2026-10-17 12:00:00,17995000
+M,latest_index,16,4,2026-10-17 12:00:00,113300
+M,latest_index,17,1,2026-11-26 12:00:00,34500
+M,latest_scan,17,1,2026-11-26 12:00:00,18904900
+M,report_7d,17,,,18121600
+M,report_30d,17,,,75034600
+M,daily_summary,17,,,98400
+M,daily_detail,17,,,13621600
+M,bill,17,,,6086500
+M,bill,18,,,5759500
+M,daily_detail,18,,,13724300
+M,daily_summary,18,,,51400
+M,report_30d,18,,,75158800
+M,report_7d,18,,,16098300
+M,latest_scan,18,4,2026-11-26 12:00:00,18027200
+M,latest_index,18,4,2026-11-26 12:00:00,50900
+M,latest_index,19,1,2026-09-07 12:00:00,16900
+M,latest_scan,19,1,2026-09-07 12:00:00,16688900
+M,report_7d,19,,,17473200
+M,report_30d,19,,,76394400
+M,daily_summary,19,,,73200
+M,daily_detail,19,,,13311800
+M,bill,19,,,5972500
+M,bill,20,,,5707800
+M,daily_detail,20,,,12900000
+M,daily_summary,20,,,55300
+M,report_30d,20,,,71035200
+M,report_7d,20,,,15451600
+M,latest_scan,20,4,2026-09-07 12:00:00,15902500
+M,latest_index,20,4,2026-09-07 12:00:00,54400
+M,latest_index,21,1,2026-10-17 12:00:00,17600
+M,latest_scan,21,1,2026-10-17 12:00:00,15497200
+M,report_7d,21,,,16275100
+M,report_30d,21,,,71713400
+M,daily_summary,21,,,74100
+M,daily_detail,21,,,14590900
+M,bill,21,,,6250600
+M,bill,22,,,5749900
+M,daily_detail,22,,,12899200
+M,daily_summary,22,,,60000
+M,report_30d,22,,,79353200
+M,report_7d,22,,,17158400
+M,latest_scan,22,4,2026-10-17 12:00:00,16142000
+M,latest_index,22,4,2026-10-17 12:00:00,53000
+M,latest_index,23,1,2026-11-26 12:00:00,18600
+M,latest_scan,23,1,2026-11-26 12:00:00,18264500
+M,report_7d,23,,,18716100
+M,report_30d,23,,,85109500
+M,daily_summary,23,,,80300
+M,daily_detail,23,,,14636300
+M,bill,23,,,6832900
+M,bill,24,,,6790400
+M,daily_detail,24,,,16388100
+M,daily_summary,24,,,86000
+M,report_30d,24,,,85754900
+M,report_7d,24,,,16362900
+M,latest_scan,24,4,2026-11-26 12:00:00,18550000
+M,latest_index,24,4,2026-11-26 12:00:00,60900
+M,latest_index,25,1,2026-09-07 12:00:00,22300
+M,latest_scan,25,1,2026-09-07 12:00:00,17790800
+M,report_7d,25,,,17843000
+M,report_30d,25,,,79634600
+M,daily_summary,25,,,86700
+M,daily_detail,25,,,14564400
+M,bill,25,,,6991300
+M,bill,26,,,7923900
+M,daily_detail,26,,,17413200
+M,daily_summary,26,,,98000
+M,report_30d,26,,,81745900
+M,report_7d,26,,,15492600
+M,latest_scan,26,4,2026-09-07 12:00:00,15588800
+M,latest_index,26,4,2026-09-07 12:00:00,53600
+M,latest_index,27,1,2026-10-17 12:00:00,17400
+M,latest_scan,27,1,2026-10-17 12:00:00,15315300
+M,report_7d,27,,,16869000
+M,report_30d,27,,,87698800
+M,daily_summary,27,,,148600
+M,daily_detail,27,,,19511300
+M,bill,27,,,9576100
+M,bill,28,,,10885400
+M,daily_detail,28,,,18755700
+M,daily_summary,28,,,169500
+M,report_30d,28,,,98739600
+M,report_7d,28,,,23150100
+M,latest_scan,28,4,2026-10-17 12:00:00,22765800
+M,latest_index,28,4,2026-10-17 12:00:00,61900
+M,latest_index,29,1,2026-11-26 12:00:00,19700
+M,latest_scan,29,1,2026-11-26 12:00:00,23810000
+M,report_7d,29,,,20276900
+M,report_30d,29,,,80941900
+M,daily_summary,29,,,79100
+M,daily_detail,29,,,15399300
+M,bill,29,,,7184900
+M,bill,30,,,7188100
+M,daily_detail,30,,,15849100
+M,daily_summary,30,,,78800
+M,report_30d,30,,,90659300
+M,report_7d,30,,,23629400
+M,latest_scan,30,4,2026-11-26 12:00:00,22602300
+M,latest_index,30,4,2026-11-26 12:00:00,73900
+M,latest_index,31,1,2026-09-07 12:00:00,21600
+M,latest_scan,31,1,2026-09-07 12:00:00,23418800
+M,report_7d,31,,,22179600
+M,report_30d,31,,,95509100
+M,daily_summary,31,,,151300
+M,daily_detail,31,,,19939900
+M,bill,31,,,9275200
+M,bill,32,,,9684900
+M,daily_detail,32,,,17923700
+M,daily_summary,32,,,84600
+M,report_30d,32,,,83741100
+M,report_7d,32,,,20165900
+M,latest_scan,32,4,2026-09-07 12:00:00,19466900
+M,latest_index,32,4,2026-09-07 12:00:00,82600
+M,latest_index,33,1,2026-10-17 12:00:00,25700
+M,latest_scan,33,1,2026-10-17 12:00:00,17540700
+M,report_7d,33,,,18704200
+M,report_30d,33,,,84019400
+M,daily_summary,33,,,118400
+M,daily_detail,33,,,15326900
+M,bill,33,,,6576900
+M,bill,34,,,6001100
+M,daily_detail,34,,,15710000
+M,daily_summary,34,,,79000
+M,report_30d,34,,,82900700
+M,report_7d,34,,,17679900
+M,latest_scan,34,4,2026-10-17 12:00:00,18556500
+M,latest_index,34,4,2026-10-17 12:00:00,84200
+M,latest_index,35,1,2026-11-26 12:00:00,25100
+M,latest_scan,35,1,2026-11-26 12:00:00,19213400
+M,report_7d,35,,,19123100
+M,report_30d,35,,,80664200
+M,daily_summary,35,,,108300
+M,daily_detail,35,,,13973200
+M,bill,35,,,6263400
+M,bill,36,,,5872400
+M,daily_detail,36,,,14036300
+M,daily_summary,36,,,76400
+M,report_30d,36,,,75425200
+M,report_7d,36,,,16190400
+M,latest_scan,36,4,2026-11-26 12:00:00,17187000
+M,latest_index,36,4,2026-11-26 12:00:00,73400
+M,latest_index,37,1,2026-09-07 12:00:00,22600
+M,latest_scan,37,1,2026-09-07 12:00:00,15842800
+M,report_7d,37,,,17335100
+M,report_30d,37,,,81917200
+M,daily_summary,37,,,144400
+M,daily_detail,37,,,15644500
+M,bill,37,,,6982700
+M,bill,38,,,6088300
+M,daily_detail,38,,,15599900
+M,daily_summary,38,,,76600
+M,report_30d,38,,,78912100
+M,report_7d,38,,,15694600
+M,latest_scan,38,4,2026-09-07 12:00:00,16522200
+M,latest_index,38,4,2026-09-07 12:00:00,86500
+M,latest_index,39,1,2026-10-17 12:00:00,22800
+M,latest_scan,39,1,2026-10-17 12:00:00,15825700
+M,report_7d,39,,,16318700
+M,report_30d,39,,,71473500
+M,daily_summary,39,,,75300
+M,daily_detail,39,,,12914100
+M,bill,39,,,6000800
+M,bill,40,,,5759600
+M,daily_detail,40,,,12870300
+M,daily_summary,40,,,52800
+M,report_30d,40,,,72156800
+M,report_7d,40,,,15367600
+M,latest_scan,40,4,2026-10-17 12:00:00,15702500
+M,latest_index,40,4,2026-10-17 12:00:00,47500
+M,latest_index,41,1,2026-11-26 12:00:00,19900
+M,latest_scan,41,1,2026-11-26 12:00:00,15193400
+M,report_7d,41,,,16243200
+M,report_30d,41,,,70897300
+M,daily_summary,41,,,70600
+M,daily_detail,41,,,12818400
+M,bill,41,,,5973400
+M,bill,42,,,5770300
+M,daily_detail,42,,,12979200
+M,daily_summary,42,,,67400
+M,report_30d,42,,,71152000
+M,report_7d,42,,,15369100
+M,latest_scan,42,4,2026-11-26 12:00:00,15911900
+M,latest_index,42,4,2026-11-26 12:00:00,49400
+M,latest_index,43,1,2026-09-07 12:00:00,17500
+M,latest_scan,43,1,2026-09-07 12:00:00,14766600
+M,report_7d,43,,,16268800
+M,report_30d,43,,,73994000
+M,daily_summary,43,,,90800
+M,daily_detail,43,,,13742400
+M,bill,43,,,6393100
+M,bill,44,,,6202300
+M,daily_detail,44,,,13959400
+M,daily_summary,44,,,67900
+M,report_30d,44,,,73830300
+M,report_7d,44,,,15816300
+M,latest_scan,44,4,2026-09-07 12:00:00,15572700
+M,latest_index,44,4,2026-09-07 12:00:00,48700
+M,latest_index,45,1,2026-10-17 12:00:00,17900
+M,latest_scan,45,1,2026-10-17 12:00:00,15330800
+M,report_7d,45,,,16645200
+M,report_30d,45,,,71973500
+M,daily_summary,45,,,76300
+M,daily_detail,45,,,13045500
+M,bill,45,,,6535900
+M,bill,46,,,5846100
+M,daily_detail,46,,,13064700
+M,daily_summary,46,,,55400
+M,report_30d,46,,,71126700
+M,report_7d,46,,,15569600
+M,latest_scan,46,4,2026-10-17 12:00:00,15639300
+M,latest_index,46,4,2026-10-17 12:00:00,44900
+M,latest_index,47,1,2026-11-26 12:00:00,17500
+M,latest_scan,47,1,2026-11-26 12:00:00,15142500
+M,report_7d,47,,,16248300
+M,report_30d,47,,,71526200
+M,daily_summary,47,,,76200
+M,daily_detail,47,,,12925100
+M,bill,47,,,6078400
+M,bill,48,,,5836800
+M,daily_detail,48,,,12827900
+M,daily_summary,48,,,49200
+M,report_30d,48,,,75071700
+M,report_7d,48,,,15826500
+M,latest_scan,48,4,2026-11-26 12:00:00,16159200
+M,latest_index,48,4,2026-11-26 12:00:00,46600
+M,latest_index,49,1,2026-09-07 12:00:00,18600
+M,latest_scan,49,1,2026-09-07 12:00:00,14955700
+M,report_7d,49,,,16310300
+M,report_30d,49,,,71330600
+M,daily_summary,49,,,71000
+M,daily_detail,49,,,12837400
+M,bill,49,,,6094900
+M,bill,50,,,6084500
+M,daily_detail,50,,,12950900
+M,daily_summary,50,,,53100
+M,report_30d,50,,,72457400
+M,report_7d,50,,,16144300
+M,latest_scan,50,4,2026-09-07 12:00:00,15686600
+M,latest_index,50,4,2026-09-07 12:00:00,56000
+M,latest_index,51,1,2026-10-17 12:00:00,18000
+M,latest_scan,51,1,2026-10-17 12:00:00,15751500
+M,report_7d,51,,,16660300
+M,report_30d,51,,,73754700
+M,daily_summary,51,,,79200
+M,daily_detail,51,,,13071300
+M,bill,51,,,6083300
+M,bill,52,,,5876200
+M,daily_detail,52,,,12955500
+M,daily_summary,52,,,50800
+M,report_30d,52,,,71444600
+M,report_7d,52,,,15510300
+M,latest_scan,52,4,2026-10-17 12:00:00,15816300
+M,latest_index,52,4,2026-10-17 12:00:00,47800
+M,latest_index,53,1,2026-11-26 12:00:00,18700
+M,latest_scan,53,1,2026-11-26 12:00:00,15455900
+M,report_7d,53,,,16226700
+M,report_30d,53,,,74340600
+M,daily_summary,53,,,106100
+M,daily_detail,53,,,14413300
+M,bill,53,,,6513800
+M,bill,54,,,6022300
+M,daily_detail,54,,,13810200
+M,daily_summary,54,,,63800
+M,report_30d,54,,,75755900
+M,report_7d,54,,,16676000
+M,latest_scan,54,4,2026-11-26 12:00:00,18504200
+M,latest_index,54,4,2026-11-26 12:00:00,57400
+M,latest_index,55,1,2026-09-07 12:00:00,16700
+M,latest_scan,55,1,2026-09-07 12:00:00,15938000
+M,report_7d,55,,,17743200
+M,report_30d,55,,,80242500
+M,daily_summary,55,,,81700
+M,daily_detail,55,,,13393800
+M,bill,55,,,6388400
+M,bill,56,,,5977400
+M,daily_detail,56,,,13608200
+M,daily_summary,56,,,62900
+M,report_30d,56,,,80198700
+M,report_7d,56,,,17799100
+M,latest_scan,56,4,2026-09-07 12:00:00,18997800
+M,latest_index,56,4,2026-09-07 12:00:00,85300
+M,latest_index,57,1,2026-10-17 12:00:00,22000
+M,latest_scan,57,1,2026-10-17 12:00:00,19091300
+M,report_7d,57,,,18800300
+M,report_30d,57,,,80178300
+M,daily_summary,57,,,115400
+M,daily_detail,57,,,13885800
+M,bill,57,,,6282900
+M,bill,58,,,6093700
+M,daily_detail,58,,,13532600
+M,daily_summary,58,,,77400
+M,report_30d,58,,,83147200
+M,report_7d,58,,,16659000
+M,latest_scan,58,4,2026-10-17 12:00:00,18335700
+M,latest_index,58,4,2026-10-17 12:00:00,55300
+M,latest_index,59,1,2026-11-26 12:00:00,18900
+M,latest_scan,59,1,2026-11-26 12:00:00,16049200
+M,report_7d,59,,,16963800
+M,report_30d,59,,,73959800
+M,daily_summary,59,,,72900
+M,daily_detail,59,,,13429000
+M,bill,59,,,6214700
+M,bill,60,,,5909600
+M,daily_detail,60,,,13025400
+M,daily_summary,60,,,56700
+M,report_30d,60,,,72003900
+M,report_7d,60,,,17217800
+M,latest_scan,60,4,2026-11-26 12:00:00,16866800
+M,latest_index,60,4,2026-11-26 12:00:00,60200
+L,latest_index,1,1,2026-09-07 12:00:00,65800
+L,latest_scan,1,1,2026-09-07 12:00:00,81365700
+L,report_7d,1,,,12781500
+L,report_30d,1,,,16733100
+L,daily_summary,1,,,106000
+L,daily_detail,1,,,3620200
+L,bill,1,,,6191700
+L,bill,2,,,5966100
+L,daily_detail,2,,,3665400
+L,daily_summary,2,,,41600
+L,report_30d,2,,,16464900
+L,report_7d,2,,,11294300
+L,latest_scan,2,4,2026-09-07 12:00:00,82467100
+L,latest_index,2,4,2026-09-07 12:00:00,64400
+L,latest_index,3,1,2026-10-17 12:00:00,18600
+L,latest_scan,3,1,2026-10-17 12:00:00,85321400
+L,report_7d,3,,,11960200
+L,report_30d,3,,,16489700
+L,daily_summary,3,,,73200
+L,daily_detail,3,,,3653000
+L,bill,3,,,6264600
+L,bill,4,,,6032800
+L,daily_detail,4,,,3643000
+L,daily_summary,4,,,41300
+L,report_30d,4,,,16330100
+L,report_7d,4,,,11190600
+L,latest_scan,4,4,2026-10-17 12:00:00,81774900
+L,latest_index,4,4,2026-10-17 12:00:00,68000
+L,latest_index,5,1,2026-11-26 12:00:00,19600
+L,latest_scan,5,1,2026-11-26 12:00:00,81451200
+L,report_7d,5,,,11857700
+L,report_30d,5,,,16793100
+L,daily_summary,5,,,103800
+L,daily_detail,5,,,3688800
+L,bill,5,,,6193000
+L,bill,6,,,5958500
+L,daily_detail,6,,,3617200
+L,daily_summary,6,,,40000
+L,report_30d,6,,,16209200
+L,report_7d,6,,,11062700
+L,latest_scan,6,4,2026-11-26 12:00:00,78511700
+L,latest_index,6,4,2026-11-26 12:00:00,79500
+L,latest_index,7,1,2026-09-07 12:00:00,20800
+L,latest_scan,7,1,2026-09-07 12:00:00,82511100
+L,report_7d,7,,,12116800
+L,report_30d,7,,,16779400
+L,daily_summary,7,,,89700
+L,daily_detail,7,,,3598000
+L,bill,7,,,6143500
+L,bill,8,,,5815100
+L,daily_detail,8,,,3537500
+L,daily_summary,8,,,41100
+L,report_30d,8,,,18279400
+L,report_7d,8,,,12062600
+L,latest_scan,8,4,2026-09-07 12:00:00,83110500
+L,latest_index,8,4,2026-09-07 12:00:00,66200
+L,latest_index,9,1,2026-10-17 12:00:00,18900
+L,latest_scan,9,1,2026-10-17 12:00:00,78036800
+L,report_7d,9,,,11603300
+L,report_30d,9,,,15941600
+L,daily_summary,9,,,71100
+L,daily_detail,9,,,3459200
+L,bill,9,,,5960500
+L,bill,10,,,5787300
+L,daily_detail,10,,,3450500
+L,daily_summary,10,,,35500
+L,report_30d,10,,,15807700
+L,report_7d,10,,,10854000
+L,latest_scan,10,4,2026-10-17 12:00:00,77942200
+L,latest_index,10,4,2026-10-17 12:00:00,64800
+L,latest_index,11,1,2026-11-26 12:00:00,22200
+L,latest_scan,11,1,2026-11-26 12:00:00,77825400
+L,report_7d,11,,,11585300
+L,report_30d,11,,,15967200
+L,daily_summary,11,,,66400
+L,daily_detail,11,,,3476300
+L,bill,11,,,6037100
+L,bill,12,,,5844000
+L,daily_detail,12,,,3505800
+L,daily_summary,12,,,37400
+L,report_30d,12,,,17532600
+L,report_7d,12,,,11187700
+L,latest_scan,12,4,2026-11-26 12:00:00,78657200
+L,latest_index,12,4,2026-11-26 12:00:00,65000
+L,latest_index,13,1,2026-09-07 12:00:00,17700
+L,latest_scan,13,1,2026-09-07 12:00:00,77877700
+L,report_7d,13,,,11645800
+L,report_30d,13,,,15928000
+L,daily_summary,13,,,65700
+L,daily_detail,13,,,3453800
+L,bill,13,,,5948800
+L,bill,14,,,5866700
+L,daily_detail,14,,,3492600
+L,daily_summary,14,,,37500
+L,report_30d,14,,,15871200
+L,report_7d,14,,,10936400
+L,latest_scan,14,4,2026-09-07 12:00:00,77778900
+L,latest_index,14,4,2026-09-07 12:00:00,63500
+L,latest_index,15,1,2026-10-17 12:00:00,18600
+L,latest_scan,15,1,2026-10-17 12:00:00,77636900
+L,report_7d,15,,,11633700
+L,report_30d,15,,,15966300
+L,daily_summary,15,,,65400
+L,daily_detail,15,,,3461900
+L,bill,15,,,6099300
+L,bill,16,,,5774500
+L,daily_detail,16,,,3453300
+L,daily_summary,16,,,36600
+L,report_30d,16,,,15790200
+L,report_7d,16,,,10880000
+L,latest_scan,16,4,2026-10-17 12:00:00,80091500
+L,latest_index,16,4,2026-10-17 12:00:00,74000
+L,latest_index,17,1,2026-11-26 12:00:00,20000
+L,latest_scan,17,1,2026-11-26 12:00:00,81570600
+L,report_7d,17,,,11617700
+L,report_30d,17,,,15906600
+L,daily_summary,17,,,69100
+L,daily_detail,17,,,3429300
+L,bill,17,,,5993200
+L,bill,18,,,5849100
+L,daily_detail,18,,,3451300
+L,daily_summary,18,,,36100
+L,report_30d,18,,,15780200
+L,report_7d,18,,,10908700
+L,latest_scan,18,4,2026-11-26 12:00:00,78304800
+L,latest_index,18,4,2026-11-26 12:00:00,64500
+L,latest_index,19,1,2026-09-07 12:00:00,17700
+L,latest_scan,19,1,2026-09-07 12:00:00,77738200
+L,report_7d,19,,,11547900
+L,report_30d,19,,,15863600
+L,daily_summary,19,,,64600
+L,daily_detail,19,,,3481200
+L,bill,19,,,5974000
+L,bill,20,,,5784900
+L,daily_detail,20,,,3469400
+L,daily_summary,20,,,37900
+L,report_30d,20,,,15803800
+L,report_7d,20,,,10909000
+L,latest_scan,20,4,2026-09-07 12:00:00,78001900
+L,latest_index,20,4,2026-09-07 12:00:00,67900
+L,latest_index,21,1,2026-10-17 12:00:00,18400
+L,latest_scan,21,1,2026-10-17 12:00:00,78462400
+L,report_7d,21,,,11804000
+L,report_30d,21,,,16169300
+L,daily_summary,21,,,74700
+L,daily_detail,21,,,3542300
+L,bill,21,,,6047300
+L,bill,22,,,5865600
+L,daily_detail,22,,,3601500
+L,daily_summary,22,,,40600
+L,report_30d,22,,,16151500
+L,report_7d,22,,,11159900
+L,latest_scan,22,4,2026-10-17 12:00:00,78542200
+L,latest_index,22,4,2026-10-17 12:00:00,64800
+L,latest_index,23,1,2026-11-26 12:00:00,19100
+L,latest_scan,23,1,2026-11-26 12:00:00,77967300
+L,report_7d,23,,,11595800
+L,report_30d,23,,,15921000
+L,daily_summary,23,,,63300
+L,daily_detail,23,,,3480100
+L,bill,23,,,5997000
+L,bill,24,,,5766100
+L,daily_detail,24,,,3467700
+L,daily_summary,24,,,37200
+L,report_30d,24,,,15831100
+L,report_7d,24,,,10922800
+L,latest_scan,24,4,2026-11-26 12:00:00,78647500
+L,latest_index,24,4,2026-11-26 12:00:00,64400
+L,latest_index,25,1,2026-09-07 12:00:00,17900
+L,latest_scan,25,1,2026-09-07 12:00:00,78272900
+L,report_7d,25,,,11634700
+L,report_30d,25,,,15935500
+L,daily_summary,25,,,64900
+L,daily_detail,25,,,3459300
+L,bill,25,,,5966400
+L,bill,26,,,5770000
+L,daily_detail,26,,,3473500
+L,daily_summary,26,,,36500
+L,report_30d,26,,,15839900
+L,report_7d,26,,,10937300
+L,latest_scan,26,4,2026-09-07 12:00:00,77921100
+L,latest_index,26,4,2026-09-07 12:00:00,61800
+L,latest_index,27,1,2026-10-17 12:00:00,18200
+L,latest_scan,27,1,2026-10-17 12:00:00,78459500
+L,report_7d,27,,,11530900
+L,report_30d,27,,,15908900
+L,daily_summary,27,,,64600
+L,daily_detail,27,,,3615900
+L,bill,27,,,5998400
+L,bill,28,,,5743300
+L,daily_detail,28,,,3494200
+L,daily_summary,28,,,36600
+L,report_30d,28,,,15790000
+L,report_7d,28,,,10890800
+L,latest_scan,28,4,2026-10-17 12:00:00,78078400
+L,latest_index,28,4,2026-10-17 12:00:00,64300
+L,latest_index,29,1,2026-11-26 12:00:00,18200
+L,latest_scan,29,1,2026-11-26 12:00:00,78311600
+L,report_7d,29,,,11593800
+L,report_30d,29,,,15903800
+L,daily_summary,29,,,64500
+L,daily_detail,29,,,3443500
+L,bill,29,,,5936700
+L,bill,30,,,5791100
+L,daily_detail,30,,,3454200
+L,daily_summary,30,,,37200
+L,report_30d,30,,,15770100
+L,report_7d,30,,,10895600
+L,latest_scan,30,4,2026-11-26 12:00:00,78476200
+L,latest_index,30,4,2026-11-26 12:00:00,65200
+L,latest_index,31,1,2026-09-07 12:00:00,17800
+L,latest_scan,31,1,2026-09-07 12:00:00,78044400
+L,report_7d,31,,,11678500
+L,report_30d,31,,,16652100
+L,daily_summary,31,,,114500
+L,daily_detail,31,,,3672300
+L,bill,31,,,6281700
+L,bill,32,,,6011200
+L,daily_detail,32,,,3697800
+L,daily_summary,32,,,50800
+L,report_30d,32,,,16677200
+L,report_7d,32,,,11132300
+L,latest_scan,32,4,2026-09-07 12:00:00,79082800
+L,latest_index,32,4,2026-09-07 12:00:00,63400
+L,latest_index,33,1,2026-10-17 12:00:00,17300
+L,latest_scan,33,1,2026-10-17 12:00:00,84088000
+L,report_7d,33,,,12221800
+L,report_30d,33,,,16788200
+L,daily_summary,33,,,77100
+L,daily_detail,33,,,3576900
+L,bill,33,,,6247700
+L,bill,34,,,6050800
+L,daily_detail,34,,,3833400
+L,daily_summary,34,,,46500
+L,report_30d,34,,,16421200
+L,report_7d,34,,,11553000
+L,latest_scan,34,4,2026-10-17 12:00:00,85716300
+L,latest_index,34,4,2026-10-17 12:00:00,77700
+L,latest_index,35,1,2026-11-26 12:00:00,21700
+L,latest_scan,35,1,2026-11-26 12:00:00,81668800
+L,report_7d,35,,,12123200
+L,report_30d,35,,,16274400
+L,daily_summary,35,,,79100
+L,daily_detail,35,,,3504100
+L,bill,35,,,6022300
+L,bill,36,,,5889200
+L,daily_detail,36,,,3518900
+L,daily_summary,36,,,38900
+L,report_30d,36,,,16405300
+L,report_7d,36,,,10925900
+L,latest_scan,36,4,2026-11-26 12:00:00,78222300
+L,latest_index,36,4,2026-11-26 12:00:00,60700
+L,latest_index,37,1,2026-09-07 12:00:00,17500
+L,latest_scan,37,1,2026-09-07 12:00:00,76904800
+L,report_7d,37,,,11591700
+L,report_30d,37,,,15944000
+L,daily_summary,37,,,64600
+L,daily_detail,37,,,3455300
+L,bill,37,,,5977300
+L,bill,38,,,5844000
+L,daily_detail,38,,,3515400
+L,daily_summary,38,,,43000
+L,report_30d,38,,,15917700
+L,report_7d,38,,,10955800
+L,latest_scan,38,4,2026-09-07 12:00:00,77543100
+L,latest_index,38,4,2026-09-07 12:00:00,66900
+L,latest_index,39,1,2026-10-17 12:00:00,17900
+L,latest_scan,39,1,2026-10-17 12:00:00,77664700
+L,report_7d,39,,,11560000
+L,report_30d,39,,,16035300
+L,daily_summary,39,,,80400
+L,daily_detail,39,,,3501400
+L,bill,39,,,5984400
+L,bill,40,,,5874800
+L,daily_detail,40,,,3496100
+L,daily_summary,40,,,37200
+L,report_30d,40,,,16033700
+L,report_7d,40,,,11098200
+L,latest_scan,40,4,2026-10-17 12:00:00,80378600
+L,latest_index,40,4,2026-10-17 12:00:00,81300
+L,latest_index,41,1,2026-11-26 12:00:00,20200
+L,latest_scan,41,1,2026-11-26 12:00:00,79262100
+L,report_7d,41,,,11532300
+L,report_30d,41,,,15969000
+L,daily_summary,41,,,64000
+L,daily_detail,41,,,3544200
+L,bill,41,,,6163400
+L,bill,42,,,5862800
+L,daily_detail,42,,,3632500
+L,daily_summary,42,,,40700
+L,report_30d,42,,,15843500
+L,report_7d,42,,,10909900
+L,latest_scan,42,4,2026-11-26 12:00:00,80627200
+L,latest_index,42,4,2026-11-26 12:00:00,67100
+L,latest_index,43,1,2026-09-07 12:00:00,17500
+L,latest_scan,43,1,2026-09-07 12:00:00,80232700
+L,report_7d,43,,,11645300
+L,report_30d,43,,,15938100
+L,daily_summary,43,,,64600
+L,daily_detail,43,,,3455700
+L,bill,43,,,6146400
+L,bill,44,,,5826600
+L,daily_detail,44,,,3515600
+L,daily_summary,44,,,36900
+L,report_30d,44,,,15901300
+L,report_7d,44,,,10976300
+L,latest_scan,44,4,2026-09-07 12:00:00,79963000
+L,latest_index,44,4,2026-09-07 12:00:00,63900
+L,latest_index,45,1,2026-10-17 12:00:00,18400
+L,latest_scan,45,1,2026-10-17 12:00:00,79073300
+L,report_7d,45,,,11655300
+L,report_30d,45,,,15908300
+L,daily_summary,45,,,67000
+L,daily_detail,45,,,3473300
+L,bill,45,,,5954100
+L,bill,46,,,5809600
+L,daily_detail,46,,,3490200
+L,daily_summary,46,,,36100
+L,report_30d,46,,,15881700
+L,report_7d,46,,,10942700
+L,latest_scan,46,4,2026-10-17 12:00:00,78016800
+L,latest_index,46,4,2026-10-17 12:00:00,63500
+L,latest_index,47,1,2026-11-26 12:00:00,18600
+L,latest_scan,47,1,2026-11-26 12:00:00,77835400
+L,report_7d,47,,,11714100
+L,report_30d,47,,,16248600
+L,daily_summary,47,,,65200
+L,daily_detail,47,,,3456300
+L,bill,47,,,5978000
+L,bill,48,,,5873600
+L,daily_detail,48,,,3495000
+L,daily_summary,48,,,42200
+L,report_30d,48,,,16038200
+L,report_7d,48,,,11168500
+L,latest_scan,48,4,2026-11-26 12:00:00,78501800
+L,latest_index,48,4,2026-11-26 12:00:00,62400
+L,latest_index,49,1,2026-09-07 12:00:00,18100
+L,latest_scan,49,1,2026-09-07 12:00:00,77715700
+L,report_7d,49,,,11591700
+L,report_30d,49,,,15896200
+L,daily_summary,49,,,64000
+L,daily_detail,49,,,3468700
+L,bill,49,,,5963100
+L,bill,50,,,5826300
+L,daily_detail,50,,,3496400
+L,daily_summary,50,,,37300
+L,report_30d,50,,,15904100
+L,report_7d,50,,,10922500
+L,latest_scan,50,4,2026-09-07 12:00:00,78278900
+L,latest_index,50,4,2026-09-07 12:00:00,66800
+L,latest_index,51,1,2026-10-17 12:00:00,17800
+L,latest_scan,51,1,2026-10-17 12:00:00,78094800
+L,report_7d,51,,,11550400
+L,report_30d,51,,,15953500
+L,daily_summary,51,,,64300
+L,daily_detail,51,,,3467600
+L,bill,51,,,6003500
+L,bill,52,,,5882200
+L,daily_detail,52,,,3499600
+L,daily_summary,52,,,36600
+L,report_30d,52,,,15866500
+L,report_7d,52,,,10954900
+L,latest_scan,52,4,2026-10-17 12:00:00,77660600
+L,latest_index,52,4,2026-10-17 12:00:00,61600
+L,latest_index,53,1,2026-11-26 12:00:00,20800
+L,latest_scan,53,1,2026-11-26 12:00:00,79476400
+L,report_7d,53,,,12242300
+L,report_30d,53,,,16125800
+L,daily_summary,53,,,73400
+L,daily_detail,53,,,3473300
+L,bill,53,,,6121700
+L,bill,54,,,5973300
+L,daily_detail,54,,,3572500
+L,daily_summary,54,,,40600
+L,report_30d,54,,,16113600
+L,report_7d,54,,,11039200
+L,latest_scan,54,4,2026-11-26 12:00:00,78014400
+L,latest_index,54,4,2026-11-26 12:00:00,68100
+L,latest_index,55,1,2026-09-07 12:00:00,18200
+L,latest_scan,55,1,2026-09-07 12:00:00,77679100
+L,report_7d,55,,,11551300
+L,report_30d,55,,,16008900
+L,daily_summary,55,,,65200
+L,daily_detail,55,,,3488600
+L,bill,55,,,5976600
+L,bill,56,,,5806800
+L,daily_detail,56,,,3493700
+L,daily_summary,56,,,41100
+L,report_30d,56,,,15872600
+L,report_7d,56,,,10922700
+L,latest_scan,56,4,2026-09-07 12:00:00,77661700
+L,latest_index,56,4,2026-09-07 12:00:00,65000
+L,latest_index,57,1,2026-10-17 12:00:00,17700
+L,latest_scan,57,1,2026-10-17 12:00:00,77778000
+L,report_7d,57,,,11787100
+L,report_30d,57,,,16126400
+L,daily_summary,57,,,72000
+L,daily_detail,57,,,3500700
+L,bill,57,,,5993500
+L,bill,58,,,5843700
+L,daily_detail,58,,,3538000
+L,daily_summary,58,,,38500
+L,report_30d,58,,,15930000
+L,report_7d,58,,,11046000
+L,latest_scan,58,4,2026-10-17 12:00:00,79200000
+L,latest_index,58,4,2026-10-17 12:00:00,65200
+L,latest_index,59,1,2026-11-26 12:00:00,18100
+L,latest_scan,59,1,2026-11-26 12:00:00,82547100
+L,report_7d,59,,,12014600
+L,report_30d,59,,,16263500
+L,daily_summary,59,,,79000
+L,daily_detail,59,,,3581300
+L,bill,59,,,6360500
+L,bill,60,,,6127500
+L,daily_detail,60,,,3793600
+L,daily_summary,60,,,46400
+L,report_30d,60,,,16336600
+L,report_7d,60,,,11273500
+L,latest_scan,60,4,2026-11-26 12:00:00,81903200
+L,latest_index,60,4,2026-11-26 12:00:00,62000

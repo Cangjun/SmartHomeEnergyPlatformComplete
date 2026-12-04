@@ -1,0 +1,10 @@
+CREATE INDEX idx_rooms_home ON rooms(home_id);
+CREATE INDEX idx_members_home ON home_members(home_id);
+CREATE INDEX idx_devices_room ON devices(room_id);
+CREATE INDEX idx_readings_device_time ON device_readings(device_id,recorded_at);
+CREATE INDEX idx_energy_device_time ON energy_consumption(device_id,recorded_at);
+CREATE INDEX idx_energy_time ON energy_consumption(recorded_at);
+CREATE INDEX idx_alerts_open_time ON alerts(created_at DESC) WHERE status='OPEN';
+CREATE INDEX idx_alerts_device_time ON alerts(device_id,created_at DESC);
+CREATE INDEX idx_rules_home ON automation_rules(home_id,enabled);
+CREATE INDEX idx_admin_logs_time ON admin_logs(created_at DESC);

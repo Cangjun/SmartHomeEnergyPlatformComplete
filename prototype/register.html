@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Register prototype · Smart Home Energy</title>
+<style>
+:root{--blue:#2e7df7;--ink:#1f2a37;--muted:#6b7280;--line:#e8ecf3;--bg:#f7f9fc}
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,"Microsoft YaHei",sans-serif;background:var(--bg);color:var(--ink)}
+button,input{font:inherit}
+button{border:0;border-radius:8px;padding:9px 13px;cursor:pointer;background:var(--blue);color:white}
+button.secondary{background:#eaf1fe;color:var(--blue)}
+.login{min-height:100vh;display:grid;grid-template-columns:1fr 1fr;background:linear-gradient(135deg,#eaf1fe,#f7f9fc)}
+.hero{padding:14%;color:#185cbd}
+.hero h1{font-size:40px;margin:0 0 12px}
+.form{margin:auto;background:#fff;width:min(420px,88%);padding:34px;border-radius:16px;border:1px solid var(--line)}
+.form h1{font-size:20px;margin:0 0 4px}
+.muted{color:var(--muted);font-size:13px}
+label{display:block;margin-top:12px}
+input{width:100%;margin:7px 0 0;border:1px solid var(--line);border-radius:8px;padding:9px;background:white}
+.form button.primary{width:100%;margin-top:16px}
+.error{color:#d54a4a;font-size:12px;min-height:16px;margin:8px 0 0}
+.link{background:none;color:var(--blue);padding:0}
+.switch{margin:14px 0 0;text-align:center}
+.top{height:64px;background:white;border-bottom:1px solid var(--line);display:flex;align-items:center;padding:0 40px;gap:30px}
+.brand{font-weight:700;color:#185cbd}
+.nav{display:flex;gap:19px;flex:1}
+.nav span{color:var(--muted);padding:22px 0}
+.nav span.active{color:var(--blue);border-bottom:2px solid var(--blue)}
+.user{margin-left:auto;display:flex;gap:10px;align-items:center}
+.wrap{max-width:720px;margin:28px auto;padding:0 40px}
+.panel{background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px}
+.hide{display:none!important}
+@media(max-width:850px){.login{grid-template-columns:1fr}.hero{display:none}.top{padding:0 16px}.wrap{padding:20px}}
+</style>
+</head>
+<body>
+<div id="auth" class="login">
+  <section class="hero">
+    <h1>Smart Home Energy</h1>
+    <p>Understand today's energy use, device status, and important alerts in thirty seconds.</p>
+  </section>
+  <section class="form" id="registerView">
+    <h1>Create your account</h1>
+    <p class="muted">Register as a resident. An owner can later add this phone number to a home.</p>
+    <label>Display name<input id="name" maxlength="120" placeholder="Chen Yu"></label>
+    <label>Phone number<input id="phone" inputmode="numeric" maxlength="11" placeholder="13800000003"></label>
+    <label>Email <span class="muted">(optional)</span><input id="email" type="email" maxlength="254" placeholder="yu@example.com"></label>
+    <label>Password<input id="password" type="password" maxlength="72"></label>
+    <label>Confirm password<input id="confirm" type="password" maxlength="72"></label>
+    <p id="error" class="error"></p>
+    <button class="primary" id="create">Create account</button>
+    <p class="switch muted">Already have an account? <button class="link" id="toSignIn">Sign in</button></p>
+  </section>
+  <section class="form hide" id="doneView">
+    <h1>Account created</h1>
+    <p class="muted" id="doneText"></p>
+    <button class="primary" id="doneSignIn">Sign in</button>
+    <p class="switch"><button class="link" id="previewHome">Preview the first screen</button></p>
+  </section>
+  <section class="form hide" id="signInView">
+    <h1>Welcome back</h1>
+    <p class="muted">Sign in to manage your home energy.</p>
+    <label>Phone number or account<input id="account"></label>
+    <label>Password<input type="password" placeholder="Password"></label>
+    <button class="primary" id="fakeSignIn">Sign in</button>
+    <p class="switch muted">Need an account? <button class="link" id="toRegister">Create one</button></p>
+  </section>
+</div>
+<div id="app" class="hide">
+  <header class="top">
+    <div class="brand">Smart Home Energy</div>
+    <nav class="nav"><span class="active">Overview</span><span>Devices</span><span>Energy</span><span>Bills</span></nav>
+    <div class="user"><span id="who"></span><button class="secondary" id="back">Back to prototype</button></div>
+  </header>
+  <main class="wrap"><p class="panel">No homes are assigned to this account.</p></main>
+</div>
+<script>
+const taken = new Set(["13800000001", "13800000002", "admin"]);
+const registerView = document.getElementById("registerView");
+const doneView = document.getElementById("doneView");
+const signInView = document.getElementById("signInView");
+const error = document.getElementById("error");
+let created = null;
+
+function show(view) {
+  for (const node of [registerView, doneView, signInView]) node.classList.toggle("hide", node !== view);
+  document.getElementById("auth").classList.remove("hide");
+  document.getElementById("app").classList.add("hide");
+}
+
+document.getElementById("create").onclick = () => {
+  const name = document.getElementById("name").value.trim();
+  const phone = document.getElementById("phone").value.trim();
+  const email = document.getElementById("email").value.trim();
+  const password = document.getElementById("password").value;
+  const confirm = document.getElementById("confirm").value;
+  if (name.length < 1 || name.length > 120) return fail("Display name must contain 1 to 120 characters");
+  if (!/^\d{11}$/.test(phone)) return fail("Enter an 11-digit phone number");
+  if (taken.has(phone)) return fail("This phone is already registered");
+  if (email && (email.length > 254 || !email.includes("@"))) return fail("Enter a valid email address");
+  if (password.length < 6 || password.length > 72) return fail("Password must contain 6 to 72 characters");
+  if (password !== confirm) return fail("Passwords do not match");
+  created = { name, phone };
+  taken.add(phone);
+  error.textContent = "";
+  document.getElementById("doneText").textContent = name + " can sign in with " + phone + ". This account has no home yet.";
+  show(doneView);
+};
+document.getElementById("toSignIn").onclick = () => show(signInView);
+document.getElementById("toRegister").onclick = () => show(registerView);
+document.getElementById("doneSignIn").onclick = () => {
+  document.getElementById("account").value = created.phone;
+  show(signInView);
+};
+document.getElementById("previewHome").onclick = () => {
+  document.getElementById("who").textContent = created.name;
+  document.getElementById("auth").classList.add("hide");
+  document.getElementById("app").classList.remove("hide");
+};
+document.getElementById("fakeSignIn").onclick = () => {
+  if (!created) return failSign("Create an account in the prototype first.");
+  document.getElementById("who").textContent = created.name;
+  document.getElementById("auth").classList.add("hide");
+  document.getElementById("app").classList.remove("hide");
+};
+document.getElementById("back").onclick = () => show(registerView);
+function fail(message) { error.textContent = message; }
+function failSign(message) {
+  let node = document.getElementById("signError");
+  if (!node) {
+    node = document.createElement("p");
+    node.id = "signError";
+    node.className = "error";
+    document.getElementById("fakeSignIn").before(node);
+  }
+  node.textContent = message;
+}
+</script>
+</body>
+</html>

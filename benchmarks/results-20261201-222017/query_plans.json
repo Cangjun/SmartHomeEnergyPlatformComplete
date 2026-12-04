@@ -1,0 +1,364 @@
+{
+  "S": {
+    "latest_index": [
+      {
+        "sql": "SELECT reading_id,recorded_at,metric_value FROM device_readings \n            WHERE device_id=1 AND metric='power_w' AND recorded_at<='2026-09-07 12:00:00'\n            ORDER BY recorded_at DESC,reading_id DESC LIMIT 1",
+        "plan": [
+          "SEARCH device_readings USING INDEX idx_readings_device_metric_time (device_id=? AND metric=? AND recorded_at<?)"
+        ]
+      }
+    ],
+    "latest_scan": [
+      {
+        "sql": "SELECT reading_id,recorded_at,metric_value FROM device_readings NOT INDEXED\n            WHERE device_id=1 AND metric='power_w' AND recorded_at<='2026-09-07 12:00:00'\n            ORDER BY recorded_at DESC,reading_id DESC LIMIT 1",
+        "plan": [
+          "SCAN device_readings",
+          "USE TEMP B-TREE FOR ORDER BY"
+        ]
+      }
+    ],
+    "report_7d": [
+      {
+        "sql": "WITH scoped AS (\n             SELECT e.recorded_at,e.energy_kwh,d.device_id,d.device_name,x.type_name\n             FROM energy_consumption e JOIN devices d USING(device_id)\n             JOIN energy_sample_context x ON x.energy_id=e.energy_id\n             JOIN rooms r ON r.room_id=x.room_id\n             WHERE r.home_id=1 AND e.recorded_at>='2026-11-24 00:00:00' AND e.recorded_at<'2026-12-01 00:00:00'\n           )\n           SELECT 'trend' section,strftime('%Y-%m-%d',recorded_at) bucket,NULL name,SUM(energy_kwh) kwh\n           FROM scoped GROUP BY bucket\n           UNION ALL SELECT 'total',NULL,NULL,COALESCE(SUM(energy_kwh),0) FROM scoped\n           UNION ALL SELECT 'device',device_id,device_name,SUM(energy_kwh)\n           FROM scoped GROUP BY device_id,device_name\n           UNION ALL SELECT 'type',type_name,type_name,SUM(energy_kwh)\n           FROM scoped GROUP BY type_name",
+        "plan": [
+          "COMPOUND QUERY",
+          "LEFT-MOST SUBQUERY",
+          "SEARCH e USING INDEX idx_energy_time (recorded_at>? AND recorded_at<?)",
+          "SEARCH x USING INTEGER PRIMARY KEY (rowid=?)",
+          "BLOOM FILTER ON r (room_id=?)",
+          "SEARCH r USING INTEGER PRIMARY KEY (rowid=?)",
+          "SEARCH d USING INTEGER PRIMARY KEY (rowid=?)",
+          "USE TEMP B-TREE FOR GROUP BY",
+          "UNION ALL",
+          "SEARCH e USING INDEX idx_energy_time (recorded_at>? AND recorded_at<?)",
+          "SEARCH x USING INTEGER PRIMARY KEY (rowid=?)",
+          "SEARCH d USING INTEGER PRIMARY KEY (rowid=?)",
+          "BLOOM FILTER ON r (room_id=?)",
+          "SEARCH r USING INTEGER PRIMARY KEY (rowid=?)",
+          "UNION ALL",
+          "SCAN d",
+          "SEARCH e USING INDEX idx_energy_device_time (device_id=? AND recorded_at>? AND recorded_at<?)",
+          "SEARCH x USING INTEGER PRIMARY KEY (rowid=?)",
+          "BLOOM FILTER ON r (home_id=? AND rowid=?)",
+          "SEARCH r USING INDEX idx_rooms_home (home_id=? AND rowid=?)",
+          "UNION ALL",
+          "SEARCH e USING INDEX idx_energy_time (recorded_at>? AND recorded_at<?)",
+          "SEARCH x USING INTEGER PRIMARY KEY (rowid=?)",
+          "BLOOM FILTER ON r (room_id=?)",
+          "SEARCH r USING INTEGER PRIMARY KEY (rowid=?)",
+          "SEARCH d USING INTEGER PRIMARY KEY (rowid=?)",
+          "USE TEMP B-TREE FOR GROUP BY"
+        ]
+      }
+    ],
+    "report_30d": [
+      {
+        "sql": "WITH scoped AS (\n             SELECT e.recorded_at,e.energy_kwh,d.device_id,d.device_name,x.type_name\n             FROM energy_consumption e JOIN devices d USING(device_id)\n             JOIN energy_sample_context x ON x.energy_id=e.energy_id\n             JOIN rooms r ON r.room_id=x.room_id\n             WHERE r.home_id=1 AND e.recorded_at>='2026-11-01 00:00:00' AND e.recorded_at<'2026-12-01 00:00:00'\n           )\n           SELECT 'trend' section,strftime('%Y-%m-%d',recorded_at) bucket,NULL name,SUM(energy_kwh) kwh\n           FROM scoped GROUP BY bucket\n           UNION ALL SELECT 'total',NULL,NULL,COALESCE(SUM(energy_kwh),0) FROM scoped\n           UNION ALL SELECT 'device',device_id,device_name,SUM(energy_kwh)\n           FROM scoped GROUP BY device_id,device_name\n           UNION ALL SELECT 'type',type_name,type_name,SUM(energy_kwh)\n           FROM scoped GROUP BY type_name",
+        "plan": [
+          "COMPOUND QUERY",
+          "LEFT-MOST SUBQUERY",
+          "SEARCH e USING INDEX idx_energy_time (recorded_at>? AND recorded_at<?)",
+          "SEARCH x USING INTEGER PRIMARY KEY (rowid=?)",
+          "BLOOM FILTER ON r (room_id=?)",
+          "SEARCH r USING INTEGER PRIMARY KEY (rowid=?)",
+          "SEARCH d USING INTEGER PRIMARY KEY (rowid=?)",
+          "USE TEMP B-TREE FOR GROUP BY",
+          "UNION ALL",
+          "SEARCH e USING INDEX idx_energy_time (recorded_at>? AND recorded_at<?)",
+          "SEARCH x USING INTEGER PRIMARY KEY (rowid=?)",
+          "SEARCH d USING INTEGER PRIMARY KEY (rowid=?)",
+          "BLOOM FILTER ON r (room_id=?)",
+          "SEARCH r USING INTEGER PRIMARY KEY (rowid=?)",
+          "UNION ALL",
+          "SCAN d",
+          "SEARCH e USING INDEX idx_energy_device_time (device_id=? AND recorded_at>? AND recorded_at<?)",
+          "SEARCH x USING INTEGER PRIMARY KEY (rowid=?)",
+          "BLOOM FILTER ON r (home_id=? AND rowid=?)",
+          "SEARCH r USING INDEX idx_rooms_home (home_id=? AND rowid=?)",
+          "UNION ALL",
+          "SEARCH e USING INDEX idx_energy_time (recorded_at>? AND recorded_at<?)",
+          "SEARCH x USING INTEGER PRIMARY KEY (rowid=?)",
+          "BLOOM FILTER ON r (room_id=?)",
+          "SEARCH r USING INTEGER PRIMARY KEY (rowid=?)",
+          "SEARCH d USING INTEGER PRIMARY KEY (rowid=?)",
+          "USE TEMP B-TREE FOR GROUP BY"
+        ]
+      }
+    ],
+    "daily_summary": [
+      {
+        "sql": "SELECT summary_date,ROUND(total_kwh,4) FROM daily_energy_summary\n           WHERE home_id=1 AND summary_date>='2026-11-01' AND summary_date<'2026-12-01' ORDER BY summary_date",
+        "plan": [
+          "SEARCH daily_energy_summary USING INDEX sqlite_autoindex_daily_energy_summary_1 (home_id=? AND summary_date>? AND summary_date<?)"
+        ]
+      }
+    ],
+    "daily_detail": [
+      {
+        "sql": "SELECT substr(e.recorded_at,1,10) day,ROUND(SUM(e.energy_kwh),4)\n            FROM rooms r JOIN energy_sample_context x USING(room_id)\n            JOIN energy_consumption e USING(energy_id)\n            WHERE r.home_id=1 AND e.recorded_at>='2026-11-01' AND e.recorded_at<'2026-12-01' GROUP BY day ORDER BY day",
+        "plan": [
+          "SEARCH e USING INDEX idx_energy_time (recorded_at>? AND recorded_at<?)",
+          "SEARCH x USING INTEGER PRIMARY KEY (rowid=?)",
+          "BLOOM FILTER ON r (room_id=?)",
+          "SEARCH r USING INTEGER PRIMARY KEY (rowid=?)",
+          "USE TEMP B-TREE FOR GROUP BY"
+        ]
+      }
+    ],
+    "bill": [
+      {
+        "sql": "WITH source AS (\n                   SELECT substr(e.recorded_at,1,10) sample_day,e.energy_kwh,(CAST(substr(e.recorded_at,12,2) AS INTEGER)*60+CAST(substr(e.recorded_at,15,2) AS INTEGER)) minute,(SELECT plan_id FROM pricing_plans WHERE effective_from<=substr(e.recorded_at,1,10)\n     ORDER BY effective_from DESC,plan_id DESC LIMIT 1) plan_id\n                   FROM rooms r JOIN devices d USING(room_id) JOIN energy_consumption e USING(device_id)\n                 WHERE r.home_id=1 AND e.recorded_at>='2026-11-01' AND e.recorded_at<'2026-12-01'\n                 )\n                 SELECT plan.plan_id,plan.plan_name,plan.effective_from,p.period_name,p.price_per_kwh,\n                        CASE WHEN p.plan_id IS NULL THEN source.sample_day END missing_day,\n                        ROUND(SUM(source.energy_kwh),8) kwh\n                 FROM source LEFT JOIN pricing_periods p\n                   ON p.plan_id=source.plan_id AND source.minute>=p.start_minute AND source.minute<p.end_minute\n                 LEFT JOIN pricing_plans plan ON plan.plan_id=p.plan_id\n                 GROUP BY plan.plan_id,p.period_name,p.price_per_kwh,missing_day\n                 ORDER BY plan.effective_from,plan.plan_id,MIN(p.start_minute),p.period_name",
+        "plan": [
+          "SEARCH r USING COVERING INDEX idx_rooms_home (home_id=?)",
+          "SEARCH d USING COVERING INDEX idx_devices_room (room_id=?)",
+          "SEARCH e USING INDEX idx_energy_device_time (device_id=? AND recorded_at>? AND recorded_at<?)",
+          "SCAN p LEFT-JOIN",
+          "CORRELATED SCALAR SUBQUERY 1",
+          "SEARCH pricing_plans USING COVERING INDEX idx_pricing_effective_date (effective_from<?)",
+          "SCAN plan LEFT-JOIN",
+          "USE TEMP B-TREE FOR GROUP BY",
+          "USE TEMP B-TREE FOR ORDER BY"
+        ]
+      }
+    ]
+  },
+  "M": {
+    "latest_index": [
+      {
+        "sql": "SELECT reading_id,recorded_at,metric_value FROM device_readings \n            WHERE device_id=1 AND metric='power_w' AND recorded_at<='2026-09-07 12:00:00'\n            ORDER BY recorded_at DESC,reading_id DESC LIMIT 1",
+        "plan": [
+          "SEARCH device_readings USING INDEX idx_readings_device_metric_time (device_id=? AND metric=? AND recorded_at<?)"
+        ]
+      }
+    ],
+    "latest_scan": [
+      {
+        "sql": "SELECT reading_id,recorded_at,metric_value FROM device_readings NOT INDEXED\n            WHERE device_id=1 AND metric='power_w' AND recorded_at<='2026-09-07 12:00:00'\n            ORDER BY recorded_at DESC,reading_id DESC LIMIT 1",
+        "plan": [
+          "SCAN device_readings",
+          "USE TEMP B-TREE FOR ORDER BY"
+        ]
+      }
+    ],
+    "report_7d": [
+      {
+        "sql": "WITH scoped AS (\n             SELECT e.recorded_at,e.energy_kwh,d.device_id,d.device_name,x.type_name\n             FROM energy_consumption e JOIN devices d USING(device_id)\n             JOIN energy_sample_context x ON x.energy_id=e.energy_id\n             JOIN rooms r ON r.room_id=x.room_id\n             WHERE r.home_id=1 AND e.recorded_at>='2026-11-24 00:00:00' AND e.recorded_at<'2026-12-01 00:00:00'\n           )\n           SELECT 'trend' section,strftime('%Y-%m-%d',recorded_at) bucket,NULL name,SUM(energy_kwh) kwh\n           FROM scoped GROUP BY bucket\n           UNION ALL SELECT 'total',NULL,NULL,COALESCE(SUM(energy_kwh),0) FROM scoped\n           UNION ALL SELECT 'device',device_id,device_name,SUM(energy_kwh)\n           FROM scoped GROUP BY device_id,device_name\n           UNION ALL SELECT 'type',type_name,type_name,SUM(energy_kwh)\n           FROM scoped GROUP BY type_name",
+        "plan": [
+          "COMPOUND QUERY",
+          "LEFT-MOST SUBQUERY",
+          "SEARCH e USING INDEX idx_energy_time (recorded_at>? AND recorded_at<?)",
+          "SEARCH x USING INTEGER PRIMARY KEY (rowid=?)",
+          "BLOOM FILTER ON r (room_id=?)",
+          "SEARCH r USING INTEGER PRIMARY KEY (rowid=?)",
+          "SEARCH d USING INTEGER PRIMARY KEY (rowid=?)",
+          "USE TEMP B-TREE FOR GROUP BY",
+          "UNION ALL",
+          "SEARCH e USING INDEX idx_energy_time (recorded_at>? AND recorded_at<?)",
+          "SEARCH x USING INTEGER PRIMARY KEY (rowid=?)",
+          "SEARCH d USING INTEGER PRIMARY KEY (rowid=?)",
+          "BLOOM FILTER ON r (home_id=? AND rowid=?)",
+          "SEARCH r USING INDEX idx_rooms_home (home_id=? AND rowid=?)",
+          "UNION ALL",
+          "SCAN d",
+          "SEARCH e USING INDEX idx_energy_device_time (device_id=? AND recorded_at>? AND recorded_at<?)",
+          "SEARCH x USING INTEGER PRIMARY KEY (rowid=?)",
+          "BLOOM FILTER ON r (home_id=? AND rowid=?)",
+          "SEARCH r USING INDEX idx_rooms_home (home_id=? AND rowid=?)",
+          "UNION ALL",
+          "SEARCH e USING INDEX idx_energy_time (recorded_at>? AND recorded_at<?)",
+          "SEARCH x USING INTEGER PRIMARY KEY (rowid=?)",
+          "BLOOM FILTER ON r (room_id=?)",
+          "SEARCH r USING INTEGER PRIMARY KEY (rowid=?)",
+          "SEARCH d USING INTEGER PRIMARY KEY (rowid=?)",
+          "USE TEMP B-TREE FOR GROUP BY"
+        ]
+      }
+    ],
+    "report_30d": [
+      {
+        "sql": "WITH scoped AS (\n             SELECT e.recorded_at,e.energy_kwh,d.device_id,d.device_name,x.type_name\n             FROM energy_consumption e JOIN devices d USING(device_id)\n             JOIN energy_sample_context x ON x.energy_id=e.energy_id\n             JOIN rooms r ON r.room_id=x.room_id\n             WHERE r.home_id=1 AND e.recorded_at>='2026-11-01 00:00:00' AND e.recorded_at<'2026-12-01 00:00:00'\n           )\n           SELECT 'trend' section,strftime('%Y-%m-%d',recorded_at) bucket,NULL name,SUM(energy_kwh) kwh\n           FROM scoped GROUP BY bucket\n           UNION ALL SELECT 'total',NULL,NULL,COALESCE(SUM(energy_kwh),0) FROM scoped\n           UNION ALL SELECT 'device',device_id,device_name,SUM(energy_kwh)\n           FROM scoped GROUP BY device_id,device_name\n           UNION ALL SELECT 'type',type_name,type_name,SUM(energy_kwh)\n           FROM scoped GROUP BY type_name",
+        "plan": [
+          "COMPOUND QUERY",
+          "LEFT-MOST SUBQUERY",
+          "SEARCH e USING INDEX idx_energy_time (recorded_at>? AND recorded_at<?)",
+          "SEARCH x USING INTEGER PRIMARY KEY (rowid=?)",
+          "BLOOM FILTER ON r (room_id=?)",
+          "SEARCH r USING INTEGER PRIMARY KEY (rowid=?)",
+          "SEARCH d USING INTEGER PRIMARY KEY (rowid=?)",
+          "USE TEMP B-TREE FOR GROUP BY",
+          "UNION ALL",
+          "SEARCH e USING INDEX idx_energy_time (recorded_at>? AND recorded_at<?)",
+          "SEARCH x USING INTEGER PRIMARY KEY (rowid=?)",
+          "SEARCH d USING INTEGER PRIMARY KEY (rowid=?)",
+          "BLOOM FILTER ON r (home_id=? AND rowid=?)",
+          "SEARCH r USING INDEX idx_rooms_home (home_id=? AND rowid=?)",
+          "UNION ALL",
+          "SCAN d",
+          "SEARCH e USING INDEX idx_energy_device_time (device_id=? AND recorded_at>? AND recorded_at<?)",
+          "SEARCH x USING INTEGER PRIMARY KEY (rowid=?)",
+          "BLOOM FILTER ON r (home_id=? AND rowid=?)",
+          "SEARCH r USING INDEX idx_rooms_home (home_id=? AND rowid=?)",
+          "UNION ALL",
+          "SEARCH e USING INDEX idx_energy_time (recorded_at>? AND recorded_at<?)",
+          "SEARCH x USING INTEGER PRIMARY KEY (rowid=?)",
+          "BLOOM FILTER ON r (room_id=?)",
+          "SEARCH r USING INTEGER PRIMARY KEY (rowid=?)",
+          "SEARCH d USING INTEGER PRIMARY KEY (rowid=?)",
+          "USE TEMP B-TREE FOR GROUP BY"
+        ]
+      }
+    ],
+    "daily_summary": [
+      {
+        "sql": "SELECT summary_date,ROUND(total_kwh,4) FROM daily_energy_summary\n           WHERE home_id=1 AND summary_date>='2026-11-01' AND summary_date<'2026-12-01' ORDER BY summary_date",
+        "plan": [
+          "SEARCH daily_energy_summary USING INDEX sqlite_autoindex_daily_energy_summary_1 (home_id=? AND summary_date>? AND summary_date<?)"
+        ]
+      }
+    ],
+    "daily_detail": [
+      {
+        "sql": "SELECT substr(e.recorded_at,1,10) day,ROUND(SUM(e.energy_kwh),4)\n            FROM rooms r JOIN energy_sample_context x USING(room_id)\n            JOIN energy_consumption e USING(energy_id)\n            WHERE r.home_id=1 AND e.recorded_at>='2026-11-01' AND e.recorded_at<'2026-12-01' GROUP BY day ORDER BY day",
+        "plan": [
+          "SEARCH e USING INDEX idx_energy_time (recorded_at>? AND recorded_at<?)",
+          "SEARCH x USING INTEGER PRIMARY KEY (rowid=?)",
+          "BLOOM FILTER ON r (room_id=?)",
+          "SEARCH r USING INTEGER PRIMARY KEY (rowid=?)",
+          "USE TEMP B-TREE FOR GROUP BY"
+        ]
+      }
+    ],
+    "bill": [
+      {
+        "sql": "WITH source AS (\n                   SELECT substr(e.recorded_at,1,10) sample_day,e.energy_kwh,(CAST(substr(e.recorded_at,12,2) AS INTEGER)*60+CAST(substr(e.recorded_at,15,2) AS INTEGER)) minute,(SELECT plan_id FROM pricing_plans WHERE effective_from<=substr(e.recorded_at,1,10)\n     ORDER BY effective_from DESC,plan_id DESC LIMIT 1) plan_id\n                   FROM rooms r JOIN devices d USING(room_id) JOIN energy_consumption e USING(device_id)\n                 WHERE r.home_id=1 AND e.recorded_at>='2026-11-01' AND e.recorded_at<'2026-12-01'\n                 )\n                 SELECT plan.plan_id,plan.plan_name,plan.effective_from,p.period_name,p.price_per_kwh,\n                        CASE WHEN p.plan_id IS NULL THEN source.sample_day END missing_day,\n                        ROUND(SUM(source.energy_kwh),8) kwh\n                 FROM source LEFT JOIN pricing_periods p\n                   ON p.plan_id=source.plan_id AND source.minute>=p.start_minute AND source.minute<p.end_minute\n                 LEFT JOIN pricing_plans plan ON plan.plan_id=p.plan_id\n                 GROUP BY plan.plan_id,p.period_name,p.price_per_kwh,missing_day\n                 ORDER BY plan.effective_from,plan.plan_id,MIN(p.start_minute),p.period_name",
+        "plan": [
+          "SEARCH r USING COVERING INDEX idx_rooms_home (home_id=?)",
+          "SEARCH d USING COVERING INDEX idx_devices_room (room_id=?)",
+          "SEARCH e USING INDEX idx_energy_device_time (device_id=? AND recorded_at>? AND recorded_at<?)",
+          "SCAN p LEFT-JOIN",
+          "CORRELATED SCALAR SUBQUERY 1",
+          "SEARCH pricing_plans USING COVERING INDEX idx_pricing_effective_date (effective_from<?)",
+          "SCAN plan LEFT-JOIN",
+          "USE TEMP B-TREE FOR GROUP BY",
+          "USE TEMP B-TREE FOR ORDER BY"
+        ]
+      }
+    ]
+  },
+  "L": {
+    "latest_index": [
+      {
+        "sql": "SELECT reading_id,recorded_at,metric_value FROM device_readings \n            WHERE device_id=1 AND metric='power_w' AND recorded_at<='2026-09-07 12:00:00'\n            ORDER BY recorded_at DESC,reading_id DESC LIMIT 1",
+        "plan": [
+          "SEARCH device_readings USING INDEX idx_readings_device_metric_time (device_id=? AND metric=? AND recorded_at<?)"
+        ]
+      }
+    ],
+    "latest_scan": [
+      {
+        "sql": "SELECT reading_id,recorded_at,metric_value FROM device_readings NOT INDEXED\n            WHERE device_id=1 AND metric='power_w' AND recorded_at<='2026-09-07 12:00:00'\n            ORDER BY recorded_at DESC,reading_id DESC LIMIT 1",
+        "plan": [
+          "SCAN device_readings",
+          "USE TEMP B-TREE FOR ORDER BY"
+        ]
+      }
+    ],
+    "report_7d": [
+      {
+        "sql": "WITH scoped AS (\n             SELECT e.recorded_at,e.energy_kwh,d.device_id,d.device_name,x.type_name\n             FROM energy_consumption e JOIN devices d USING(device_id)\n             JOIN energy_sample_context x ON x.energy_id=e.energy_id\n             JOIN rooms r ON r.room_id=x.room_id\n             WHERE r.home_id=1 AND e.recorded_at>='2026-11-24 00:00:00' AND e.recorded_at<'2026-12-01 00:00:00'\n           )\n           SELECT 'trend' section,strftime('%Y-%m-%d',recorded_at) bucket,NULL name,SUM(energy_kwh) kwh\n           FROM scoped GROUP BY bucket\n           UNION ALL SELECT 'total',NULL,NULL,COALESCE(SUM(energy_kwh),0) FROM scoped\n           UNION ALL SELECT 'device',device_id,device_name,SUM(energy_kwh)\n           FROM scoped GROUP BY device_id,device_name\n           UNION ALL SELECT 'type',type_name,type_name,SUM(energy_kwh)\n           FROM scoped GROUP BY type_name",
+        "plan": [
+          "COMPOUND QUERY",
+          "LEFT-MOST SUBQUERY",
+          "SEARCH r USING COVERING INDEX idx_rooms_home (home_id=?)",
+          "SEARCH x USING COVERING INDEX idx_energy_context_room (room_id=?)",
+          "SEARCH e USING INTEGER PRIMARY KEY (rowid=?)",
+          "SEARCH d USING INTEGER PRIMARY KEY (rowid=?)",
+          "USE TEMP B-TREE FOR GROUP BY",
+          "UNION ALL",
+          "SEARCH r USING COVERING INDEX idx_rooms_home (home_id=?)",
+          "SEARCH x USING COVERING INDEX idx_energy_context_room (room_id=?)",
+          "SEARCH e USING INTEGER PRIMARY KEY (rowid=?)",
+          "SEARCH d USING INTEGER PRIMARY KEY (rowid=?)",
+          "UNION ALL",
+          "SEARCH r USING COVERING INDEX idx_rooms_home (home_id=?)",
+          "SEARCH x USING COVERING INDEX idx_energy_context_room (room_id=?)",
+          "SEARCH e USING INTEGER PRIMARY KEY (rowid=?)",
+          "SEARCH d USING INTEGER PRIMARY KEY (rowid=?)",
+          "USE TEMP B-TREE FOR GROUP BY",
+          "UNION ALL",
+          "SEARCH r USING COVERING INDEX idx_rooms_home (home_id=?)",
+          "SEARCH x USING INDEX idx_energy_context_room (room_id=?)",
+          "SEARCH e USING INTEGER PRIMARY KEY (rowid=?)",
+          "SEARCH d USING INTEGER PRIMARY KEY (rowid=?)",
+          "USE TEMP B-TREE FOR GROUP BY"
+        ]
+      }
+    ],
+    "report_30d": [
+      {
+        "sql": "WITH scoped AS (\n             SELECT e.recorded_at,e.energy_kwh,d.device_id,d.device_name,x.type_name\n             FROM energy_consumption e JOIN devices d USING(device_id)\n             JOIN energy_sample_context x ON x.energy_id=e.energy_id\n             JOIN rooms r ON r.room_id=x.room_id\n             WHERE r.home_id=1 AND e.recorded_at>='2026-11-01 00:00:00' AND e.recorded_at<'2026-12-01 00:00:00'\n           )\n           SELECT 'trend' section,strftime('%Y-%m-%d',recorded_at) bucket,NULL name,SUM(energy_kwh) kwh\n           FROM scoped GROUP BY bucket\n           UNION ALL SELECT 'total',NULL,NULL,COALESCE(SUM(energy_kwh),0) FROM scoped\n           UNION ALL SELECT 'device',device_id,device_name,SUM(energy_kwh)\n           FROM scoped GROUP BY device_id,device_name\n           UNION ALL SELECT 'type',type_name,type_name,SUM(energy_kwh)\n           FROM scoped GROUP BY type_name",
+        "plan": [
+          "COMPOUND QUERY",
+          "LEFT-MOST SUBQUERY",
+          "SEARCH r USING COVERING INDEX idx_rooms_home (home_id=?)",
+          "SEARCH x USING COVERING INDEX idx_energy_context_room (room_id=?)",
+          "SEARCH e USING INTEGER PRIMARY KEY (rowid=?)",
+          "SEARCH d USING INTEGER PRIMARY KEY (rowid=?)",
+          "USE TEMP B-TREE FOR GROUP BY",
+          "UNION ALL",
+          "SEARCH r USING COVERING INDEX idx_rooms_home (home_id=?)",
+          "SEARCH x USING COVERING INDEX idx_energy_context_room (room_id=?)",
+          "SEARCH e USING INTEGER PRIMARY KEY (rowid=?)",
+          "SEARCH d USING INTEGER PRIMARY KEY (rowid=?)",
+          "UNION ALL",
+          "SEARCH r USING COVERING INDEX idx_rooms_home (home_id=?)",
+          "SEARCH x USING COVERING INDEX idx_energy_context_room (room_id=?)",
+          "SEARCH e USING INTEGER PRIMARY KEY (rowid=?)",
+          "SEARCH d USING INTEGER PRIMARY KEY (rowid=?)",
+          "USE TEMP B-TREE FOR GROUP BY",
+          "UNION ALL",
+          "SEARCH r USING COVERING INDEX idx_rooms_home (home_id=?)",
+          "SEARCH x USING INDEX idx_energy_context_room (room_id=?)",
+          "SEARCH e USING INTEGER PRIMARY KEY (rowid=?)",
+          "SEARCH d USING INTEGER PRIMARY KEY (rowid=?)",
+          "USE TEMP B-TREE FOR GROUP BY"
+        ]
+      }
+    ],
+    "daily_summary": [
+      {
+        "sql": "SELECT summary_date,ROUND(total_kwh,4) FROM daily_energy_summary\n           WHERE home_id=1 AND summary_date>='2026-11-01' AND summary_date<'2026-12-01' ORDER BY summary_date",
+        "plan": [
+          "SEARCH daily_energy_summary USING INDEX sqlite_autoindex_daily_energy_summary_1 (home_id=? AND summary_date>? AND summary_date<?)"
+        ]
+      }
+    ],
+    "daily_detail": [
+      {
+        "sql": "SELECT substr(e.recorded_at,1,10) day,ROUND(SUM(e.energy_kwh),4)\n            FROM rooms r JOIN energy_sample_context x USING(room_id)\n            JOIN energy_consumption e USING(energy_id)\n            WHERE r.home_id=1 AND e.recorded_at>='2026-11-01' AND e.recorded_at<'2026-12-01' GROUP BY day ORDER BY day",
+        "plan": [
+          "SEARCH r USING COVERING INDEX idx_rooms_home (home_id=?)",
+          "SEARCH x USING COVERING INDEX idx_energy_context_room (room_id=?)",
+          "SEARCH e USING INTEGER PRIMARY KEY (rowid=?)",
+          "USE TEMP B-TREE FOR GROUP BY"
+        ]
+      }
+    ],
+    "bill": [
+      {
+        "sql": "WITH source AS (\n                   SELECT substr(e.recorded_at,1,10) sample_day,e.energy_kwh,(CAST(substr(e.recorded_at,12,2) AS INTEGER)*60+CAST(substr(e.recorded_at,15,2) AS INTEGER)) minute,(SELECT plan_id FROM pricing_plans WHERE effective_from<=substr(e.recorded_at,1,10)\n     ORDER BY effective_from DESC,plan_id DESC LIMIT 1) plan_id\n                   FROM rooms r JOIN devices d USING(room_id) JOIN energy_consumption e USING(device_id)\n                 WHERE r.home_id=1 AND e.recorded_at>='2026-11-01' AND e.recorded_at<'2026-12-01'\n                 )\n                 SELECT plan.plan_id,plan.plan_name,plan.effective_from,p.period_name,p.price_per_kwh,\n                        CASE WHEN p.plan_id IS NULL THEN source.sample_day END missing_day,\n                        ROUND(SUM(source.energy_kwh),8) kwh\n                 FROM source LEFT JOIN pricing_periods p\n                   ON p.plan_id=source.plan_id AND source.minute>=p.start_minute AND source.minute<p.end_minute\n                 LEFT JOIN pricing_plans plan ON plan.plan_id=p.plan_id\n                 GROUP BY plan.plan_id,p.period_name,p.price_per_kwh,missing_day\n                 ORDER BY plan.effective_from,plan.plan_id,MIN(p.start_minute),p.period_name",
+        "plan": [
+          "SEARCH r USING COVERING INDEX idx_rooms_home (home_id=?)",
+          "SEARCH d USING COVERING INDEX idx_devices_room (room_id=?)",
+          "SEARCH e USING INDEX idx_energy_device_time (device_id=? AND recorded_at>? AND recorded_at<?)",
+          "SCAN p LEFT-JOIN",
+          "CORRELATED SCALAR SUBQUERY 1",
+          "SEARCH pricing_plans USING COVERING INDEX idx_pricing_effective_date (effective_from<?)",
+          "SCAN plan LEFT-JOIN",
+          "USE TEMP B-TREE FOR GROUP BY",
+          "USE TEMP B-TREE FOR ORDER BY"
+        ]
+      }
+    ]
+  }
+}

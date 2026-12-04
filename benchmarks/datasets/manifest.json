@@ -1,0 +1,53 @@
+{
+  "source_sha256": "b7e2e3d493d9903e336e83647af33789f25642bc90200a89ffc785592d381df7",
+  "seed": 5003,
+  "home1_sha256": "95c8386088ea5b6a5df82bb796b8977932f05340ea757412796d99fff4ac36ae",
+  "period": [
+    "2026-09-02 21:00:00",
+    "2026-12-01 20:00:00"
+  ],
+  "stages": [
+    {
+      "name": "S",
+      "file": "S-base.db.gz",
+      "sha256": "177865fb6eebf046a4b9dfe737e83807b5fab573cde9db33094c54feaad197c4",
+      "counts": {
+        "homes": 2,
+        "rooms": 5,
+        "devices": 11,
+        "device_readings": 21600,
+        "energy_consumption": 17280,
+        "energy_sample_context": 17280,
+        "daily_energy_summary": 182
+      }
+    },
+    {
+      "name": "M",
+      "file": "M-increment.zip",
+      "sha256": "f86140608826c1856a7d9a383a74b4c1e9dbdf3f882f31bf62d0fc6c7a33d582",
+      "counts": {
+        "homes": 20,
+        "rooms": 50,
+        "devices": 110,
+        "device_readings": 216000,
+        "energy_consumption": 172800,
+        "energy_sample_context": 172800,
+        "daily_energy_summary": 1820
+      }
+    },
+    {
+      "name": "L",
+      "file": "L-increment.zip",
+      "sha256": "836fc8f48deb128950d148eabc72c6398f0e161accbf1efd311423a4a2fefb8a",
+      "counts": {
+        "homes": 100,
+        "rooms": 250,
+        "devices": 550,
+        "device_readings": 1080000,
+        "energy_consumption": 864000,
+        "energy_sample_context": 864000,
+        "daily_energy_summary": 9100
+      }
+    }
+  ]
+}
