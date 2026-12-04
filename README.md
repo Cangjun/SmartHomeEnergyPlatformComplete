@@ -41,9 +41,7 @@ dependency-free browser frontend.
 │   ├── datasets/              # Included packages; benchmarks run out of the box
 │   ├── results-*/             # Archived runs: CSV samples, query plans, metadata
 │   └── README.md              # Benchmark methodology
-├── data/                      # Local SQLite databases (git-ignored)
-├── V5_CHANGELOG.md            # v4 → v5 change list
-└── V6_CHANGELOG.md            # v5 → v6 change list
+└── data/                      # Local SQLite databases (git-ignored)
 ```
 
 ## Dependencies
